@@ -1,0 +1,24 @@
+# Maven Build Outputs
+**/target/
+*.jar
+*.war
+*.zip
+/apache-maven-3.9.6/
+
+# Frontend Build & Node Packages
+**/node_modules/
+**/dist/
+hospital-ui/.eslintcache
+
+# IDE and Project Settings
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# System and Log Outputs
+.system_generated/
+*.log
+/maven.zip
